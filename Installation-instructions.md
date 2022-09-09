@@ -18,7 +18,7 @@ Under Linux, the gfortran compiler is the preferred option, but iSALE has been c
 
 iSALE is distributed, updated and developed using git. Please ensure that you have this package installed before proceeding and that you have familiarised yourself with how to use git.
 
-pySALEPlot, the visualisation software accompanying iSALE, uses the PYTHON language. This is not distributed with iSALE; for information about PYTHON, visit: https://www.python.org/. pySALEPlot can be installed using the instructions [[PySALEPlot manual|here]].
+pySALEPlot, the visualisation software accompanying iSALE, uses the PYTHON language. This is not distributed with iSALE; for information about PYTHON, visit: https://www.python.org/. pySALEPlot can be installed using the instructions below.
 
 The latest version of iSALE also requires several widely available additional packages to be installed prior to installing iSALE.
 1. Python, NumPy, SciPy and MatPlotLib
