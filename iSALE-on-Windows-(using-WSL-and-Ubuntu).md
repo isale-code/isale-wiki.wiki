@@ -55,7 +55,7 @@ In the majority of instances, I have found that installation fails during:
 
 while configuring the gnuTzip library. This is due to missing files _rpc/rpc.h_ and others.
 
-A workaround I found is to place the missing libraries in the rpc folder from other distributions of the rpc directory. To do this:
+A workaround I found is to place the missing libraries in the rpc directory from other distributions of the rpc library. To do this:
 
     sudo apt-get install libntirpc-dev
 
