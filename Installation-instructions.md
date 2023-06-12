@@ -12,7 +12,7 @@ The recommended platform for using iSALE is Ubuntu or Fedora.
 * [[iSALE on Fedora]]
 * [[iSALE on MacOS ]]
 * [[iSALE on Windows (using VirtualBox and Ubuntu)]]
-* [[iSALE on Windows (using WSL)]]
+* [[iSALE on Windows (using WSL and Ubuntu)]]
 * [[iSALE on CentOS]]
 
 Under Linux, the gfortran compiler is the preferred option, but iSALE has been compiled successfully using the Intel (10.1) and Portland group compilers. 
