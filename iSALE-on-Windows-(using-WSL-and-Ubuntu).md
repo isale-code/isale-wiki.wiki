@@ -53,18 +53,16 @@ In the majority of instances, I have found that installation fails during:
 
     make
 
-while configuring the gnuTzip library. This is due to missing files _rpc/rpc.h_ and others.
+while configuring the gnuTzip library. This is due to missing libraries _rpc/rpc.h_ and others.
 
-A workaround I found is to place the missing libraries in the rpc directory from other distributions of the rpc library. To do this:
+However, the required libraries are available within ntirpc. First install ntirpc:
 
     sudo apt-get install libntirpc-dev
 
-Then copy the .h files into the rpc directory from the ntirpc directory:
+Then, specify the location of ntirpc in your C-path in the "make" command, i.e.:
 
-    sudo cp -r /usr/include/ntirpc/rpc /usr/include
-    sudo cp -r /usr/include/ntirpc/misc /usr/include
+    C_INCLUDE_PATH=/usr/include/ntirpc:$C_INCLUDE_PATH make
 
-There are two or three extra .h files called that are not in /rpc or /misc. These files can be copied directly. Just repeatedly run "make" to identify the files and copy them over.
+Then complete the install with:
 
-    sudo cp /usr/include/ntirpc/<>.h /usr/include
-
+    make install
