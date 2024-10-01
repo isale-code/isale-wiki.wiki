@@ -39,9 +39,15 @@ First, install pre-requisites for iSALE (this installation guide is for the Pyth
 
     sudo apt-get install build-essential gfortran g++ 
 
-Second, install pre-requisites for pySALEPlot visualisation software:
+Second, install pre-requisites for pySALEPlot visualisation software. You can either install these with `apt-get`:
 
     sudo apt-get install libpng-dev python3 python3-numpy python3-scipy python3-matplotlib python3-future
+
+Or, you can create a `conda` environment, and install them in there using `conda` or `pip`. For example:
+
+    conda create -n iSALE python=3.11
+    conda activate iSALE
+    pip install -r requirements.txt
 
 Note you will need to configure `--with-pysaleplot` to use pySALEPlot.
 
