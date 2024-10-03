@@ -1,3 +1,64 @@
+## iSALE on Apple Silicon (M1, M2, M3)
+
+We now recommend using homebrew to install and manage packages:
+
+### Install homebrew
+
+Visit the [Homebrew](https://brew.sh) website or run the command below.
+
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+### Install GNU compilers You can install the GNU compilers with:
+
+```
+brew install gcc
+```
+
+This should install both gcc and gfortran.
+
+### Install python for pySALEPlot
+
+We now recommend installing python using conda:
+
+```
+brew install miniconda
+```
+
+Once `conda` is installed we suggest that you create a conda environment to use with iSALE. To do this, you will need to create a `environment.yml` file in the isale-dev directory. An example environment file would be:
+
+```
+name: iSALE311
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+ - python=3.11
+ - pip
+ - ipython
+ - jupyter
+ - numpy
+ - scipy
+ - pip:
+   - -r requirements.txt
+```
+
+Open an empty file `environment.yml` in a text editor and paste the above into the file before saving. Make sure you save the environment file in the isale-dev directory and change into that directory. Then you can create the conda environment with:
+
+```
+conda init zsh
+conda env create -f environment.yml
+```
+
+Now, whenever you wish to use pySALEPlot you will need to activate this environment:
+
+```
+conda activate iSALE311
+```
+
+You can then `configure`, `make` and `make install` iSALE in the standard way.
+
 ## macOS 10.13 (High Sierra)
 
 With the move to High Sierra, `gcc4.9` is no longer supported. The method described here installs `gcc7` and is sufficient to get `iSALE` and `pySALEPlot` working on your High Sierra mac. 
