@@ -86,3 +86,15 @@ Then complete the install with:
 ```bash
 make install
 ```
+
+### Troubleshooting
+
+#### [rpc.h](https://github.com/isale-code/iSALE2D/issues/33) bug
+
+This is a known bug with Dellen that will be fixed in future releases. See also, [issue #18](https://github.com/isale-code/iSALE2D/issues/18) for more information on possible ways to fix it.
+
+#### [make recursive errors/Python not compiling](https://github.com/isale-code/iSALE2D/issues/31) bug & the Python Environment
+
+Python versions 3.12 and above are not recommended. 3.11 is the version that has been confirmed to work.
+
+> I can confirm I have successfully built the Python environment using [`uv`](https://docs.astral.sh/uv/getting-started/installation/#homebrew) as well, if you would like to use it. - jgd10.
