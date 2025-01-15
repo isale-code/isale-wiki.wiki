@@ -159,9 +159,9 @@ This installs the binaries, libraries, manpages and documentations, example-file
 
 At this point, you should add the location of the installed pySALEPlot libraries to your `PYTHONPATH`, so that they are accessible from wherever you run a pySALEPlot script from. To do this, add the following line to your ~/.bashrc file:
 
-<pre>
+```bash
 export PYTHONPATH="<prefix>/lib:\${PYTHONPATH}"
-</pre>
+```
 
 Where `<prefix>` is whatever you entered as the installation directory for iSALE-Dellen using the `--prefix` option (e.g., `/data/isale_user/iSALE`). For shells other than bash, this syntax may vary.
 
