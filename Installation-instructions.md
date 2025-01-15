@@ -36,24 +36,30 @@ First, download a copy of the code from the `releases` tab of the repository, or
 
 In the terminal, go to where you downloaded the iSALE dellen release, and unpack the tarball:
 
-    tar -xzvf iSALE2D-dellen.tar.gz
+```bash
+tar -xzvf iSALE2D-dellen.tar.gz
+```
 
 When this has finished you should see a directory `iSALE2D-Dellen` in the directory you are in.  
 
 Change into this directory: 
-<pre>
+
+```bash
 cd iSALE2D-Dellen
-</pre>
+```
+
 the directory you are now in is known as the *iSALE-Dellen root directory*.  The contents of this directory is referred to as your *local copy of the iSALE-Dellen repository*.
 
 ### Configuring iSALE-Dellen
 
 The next step of the installation is to configure iSALE for your specific platform and compiler. If you have not already done so, change direcry into the iSALE root directory:
 
-<pre>
+```bash
 cd iSALE2D-Dellen
-(or cd path/name-of-iSALE-root-directory)
-</pre>
+```
+
+(or `cd path/name-of-iSALE-root-directory`)
+
 
 Now you want to run the `configure` program.  By default this will attempt to install iSALE and all its associated packages. 
 
@@ -61,9 +67,9 @@ If all of the pre-requisite packages are properly installed and you are using a 
 
 However, Users will probably wish to install visualisation software for iSALE.  To install `pySALEPlot`, a python based analysis package for use with `iSALE2D`, add `--with-pysaleplot` to the `configure` command.  To install `VIMoD` a more sophisticated visualisation tool for both 2D and 3D data, with a GUI, add `--with-vimod` to the configure command.
 
-<pre>
+```bash
 ./configure --prefix=/path/to/install/directory --with-pysaleplot
-</pre>
+```
 
 Please verify that `configure` was able to set-up iSALE for all sub-projects.  A successful configure will produce output similar to:
 
@@ -140,21 +146,26 @@ If configure reports that iSALE2D/3D or any of the associated tools (pySALEPlot,
 ### Compiling and installing iSALE-Dellen
 
 If configuration succeeded, use following command to compile iSALE-Dellen
-<pre>
+
+```bash
 make
-</pre>
+```
+
 This command will create all the programs (subprograms and libraries) needed to run iSALE.
 
 Note that if you are reconfiguring (e.g., after an update or with different configure options) it is prudent to make clean before recompiling:
-<pre>
+
+```bash
 make clean
 make
-</pre>
+```
 
 To complete the installation of iSALE it is useful to copy all the files needed to run iSALE to a separate directory.  This is done using the command:
-<pre>
+
+```bash
 make install
-</pre>
+```
+
 This installs the binaries, libraries, manpages and documentations, example-files and much more in the path chosen by `--prefix=<...>` when starting configure.
 
 At this point, you should add the location of the installed pySALEPlot libraries to your `PYTHONPATH`, so that they are accessible from wherever you run a pySALEPlot script from. To do this, add the following line to your ~/.bashrc file:
@@ -170,9 +181,10 @@ Where `<prefix>` is whatever you entered as the installation directory for iSALE
 iSALE is distributed with input files for a simple demonstration simulation and a number of more complex [example problems](Example-problems).
 
 To run the demonstration problem after installing iSALE, go into the install directory `<prefix>` (e.g., `/data/isale_user/iSALE`) and list the contents.
-<pre>
+
+```bash
 cd <prefix>
-</pre>
+```
 
 If you explore this directory, you will find the following useful directories:
 
@@ -182,15 +194,16 @@ If you explore this directory, you will find the following useful directories:
 * `share/examples` contains input files for a number of [example problems](Example-problems)
 
 The best example to run first is `demo2D`. To run this, go into its directory
-<pre>
+
+```bash
 cd share/examples/demo2D
-</pre>
+```
 
 And then run the iSALE2D program:
 
-<pre>
+```bash
 ./iSALE2D
-</pre>
+```
 
 You should see a lot of information (about the set-up of the simulation you are running) printed to the terminal, before the following is printed:
 
