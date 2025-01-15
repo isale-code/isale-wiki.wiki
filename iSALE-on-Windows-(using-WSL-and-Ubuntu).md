@@ -2,7 +2,9 @@
 
 First, install Windows Subsystem for Linux (WSL). This can be done from the Microsoft Store (recommended), or in Powershell:
 
-    wsl --install
+```shell
+wsl --install
+```
 
 For further details, see:
 https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview
@@ -37,17 +39,23 @@ Second, check that Virtual Machine is enabled using _Turn Windows features on or
 
 First, install pre-requisites for iSALE (this installation guide is for the Python 3 version of iSALE-Dellen):
 
-    sudo apt-get install build-essential gfortran g++ 
+```bash
+sudo apt-get install build-essential gfortran g++ 
+```
 
 Second, install pre-requisites for pySALEPlot visualisation software. You can either install these with `apt-get`:
 
-    sudo apt-get install libpng-dev python3 python3-numpy python3-scipy python3-matplotlib python3-future
+```bash
+sudo apt-get install libpng-dev python3 python3-numpy python3-scipy python3-matplotlib python3-future
+```
 
 Or, you can create a `conda` environment, and install them in there using `conda` or `pip`. For example:
 
-    conda create -n iSALE python=3.11
-    conda activate iSALE
-    pip install -r requirements.txt
+```bash
+conda create -n iSALE python=3.11
+conda activate iSALE
+pip install -r requirements.txt
+```
 
 Note you will need to configure `--with-pysaleplot` to use pySALEPlot.
 
@@ -57,13 +65,17 @@ After installing these packages you are ready to [download and install iSALE-Del
 
 In the majority of instances, I have found that installation fails during:
 
-    make
+```bash
+make
+```
 
 while configuring the gnuTzip library. This is due to missing libraries _rpc/rpc.h_ and others.
 
 However, the required libraries are available within ntirpc. First install ntirpc:
 
-    sudo apt-get install libntirpc-dev
+```bash
+sudo apt-get install libntirpc-dev
+```
 
 Then, specify the location of ntirpc in your C-path in the "make" command, i.e.:
 
@@ -71,4 +83,6 @@ Then, specify the location of ntirpc in your C-path in the "make" command, i.e.:
 
 Then complete the install with:
 
-    make install
+```bash
+make install
+```
