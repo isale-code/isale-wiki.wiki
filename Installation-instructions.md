@@ -71,6 +71,16 @@ However, Users will probably wish to install visualisation software for iSALE.  
 ./configure --prefix=/path/to/install/directory --with-pysaleplot
 ```
 
+---
+### Special note for MacOS users
+By default, the `gcc` and `g++` commands point to Apple's clang compiler. If you followed our recommendation of installing the gnu gcc compilers from homebrew, they will likely be called something like `gcc-15` and `g++-15` (with the appropriate version number; here I have v15). 
+
+To make sure the configure script finds our gnu compilers, one method is to set them as environment variables as you run configure:
+```bash
+CC=gcc-15 CXX=g++-15 ./configure --prefix=/path/to/install/directory --with-pysaleplot
+```
+---
+
 Please verify that `configure` was able to set-up iSALE for all sub-projects.  A successful configure will produce output similar to:
 
 <pre>
